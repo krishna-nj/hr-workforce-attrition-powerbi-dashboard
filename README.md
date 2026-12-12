@@ -2,11 +2,11 @@
 
 An interactive Power BI dashboard that analyzes employee attrition, salary and hiring trends across 6,000 employee records (2023–2025).
 
-Built as part of my **Power BI Virtual Internship at CodeAlpha**.
+Built as part of my Power BI Virtual Internship at CodeAlpha.
 
-> **Note on data:** The dataset is **synthetic** (generated using ChatGPT for this project). It contains no real employee information.
+> Note on data: The dataset is synthetic (generated using ChatGPT for this project). It contains no real employee information.
 
-![Dashboard preview](screenshots/dashboard.png)
+![Dashboard preview](hrdashboard.png)
 
 ## Key Numbers
 
@@ -39,10 +39,12 @@ Built as part of my **Power BI Virtual Internship at CodeAlpha**.
 
 ## How to Open
 
-1. Download `employee_attrition__analysis.pbix`.
+1. Download employee_attrition__analysis.pbix.
 2. Open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
 
 ## About
 
-**Krishna NJ**: Data Analyst fresher | BA Economics
-[LinkedIn](https://linkedin.com/in/your-profile) · njkrishna588@gmail.com
+Krishna NJ: Data Analyst fresher | BA Economics
+
+[LinkedIn](https://www.linkedin.com/in/krishna-nj) · njkrishna588@gmail.com
+

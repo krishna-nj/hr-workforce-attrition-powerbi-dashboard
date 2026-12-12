@@ -38,7 +38,9 @@ Open employee_attrition__analysis.pbix in this repo, click Download raw file (do
 
 ## Screenshots
 
-!(hr dashboard.png)
+![HR workforce attrition dashboard](hr_dashboard.png)
+
+
 
 ## About
 

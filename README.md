@@ -1,50 +1,47 @@
-# HR Workforce Attrition Dashboard (Power BI)
+# HR Workforce Attrition Dashboard
 
-An interactive Power BI dashboard that analyzes employee attrition, salary and hiring trends across 6,000 employee records (2023–2025).
+An interactive Power BI dashboard that analyzes employee attrition, salary and hiring trends across 6,000 employee records (2023-2025). Built as part of my Power BI Virtual Internship at CodeAlpha.
 
-Built as part of my Power BI Virtual Internship at CodeAlpha.
+## Dataset
 
-> Note on data: The dataset is synthetic (generated using ChatGPT for this project). It contains no real employee information.
+- Source: synthetic dataset generated using ChatGPT for this project
+- Note: it contains no real employee information
+- 6,000 employee records, covering 2023 to 2025
+- File: workforce-employee-attrition-v1_1_0-analysis.xlsx
 
-![Dashboard preview](hrdashboard.png)
+## Workflow
 
-## Key Numbers
+- Data: workforce-employee-attrition-v1_1_0-analysis.xlsx
+- Dashboard (Power BI, DAX): employee_attrition__analysis.pbix
 
-| Metric | Value |
-| --- | --- |
-| Employee records | 6,000 |
-| Active employees | 4,975 |
-| Terminated employees | 1,025 |
-| Attrition rate | 17.08% |
+## Key numbers
 
-## What the Dashboard Covers
+- Total employees: 6,000
+- Active employees: 4,975
+- Terminated employees: 1,025
+- Attrition rate: 17.08%
+
+## What the dashboard covers
 
 - Attrition by business unit, department and age group
 - Average base salary by department
-- Hiring trends across 3 years (2023–2025)
+- Hiring trends across 3 years (2023-2025)
 - 4 KPI cards and 6 charts (bar, line and donut)
 
-## Tools Used
+## Tools
 
-- Power BI (dashboard design)
-- DAX (measures and KPIs)
-- Excel (source data)
+Power BI, DAX, Excel
 
-## Files
+## How to use
 
-| File | Description |
-| --- | --- |
-| `employee_attrition__analysis.pbix` | Power BI report file |
-| `workforce-employee-attrition-v1_1_0-analysis.xlsx` | Synthetic employee dataset (one row per employee) |
+Open employee_attrition__analysis.pbix in this repo, click Download raw file (download icon, top right), then open it in Power BI Desktop.
 
-## How to Open
+## Screenshots
 
-1. Download employee_attrition__analysis.pbix.
-2. Open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
+![HR workforce attrition dashboard](hrdashboard.png)
 
 ## About
 
-Krishna NJ: Data Analyst fresher | BA Economics
+Krishna NJ, Data Analyst fresher | BA Economics
 
-[LinkedIn](https://www.linkedin.com/in/krishna-nj) · njkrishna588@gmail.com
-
+[LinkedIn](https://www.linkedin.com/in/krishna-nj) | njkrishna588@gmail.com
